@@ -1,0 +1,9 @@
+factor,label,pct,pct_low,pct_high,dollars,dollars_low,dollars_high,p_value,weeks_with_factor
+Avg_Max_Temp,10°F warmer average high,3.335,2.7315,3.9422,315.7912,258.6392,373.279,0.0,517
+Weather_Days_Precipitated,1 more day with rain or snow,-2.7017,-3.3786,-2.0202,-255.8258,-319.9129,-191.2899,0.0,328
+Weather_Bad_Weather_days,1 more bad-weather day,-2.8708,-3.3322,-2.4072,-271.8321,-315.5201,-227.9355,0.0,366
+Weather_Cold_Days,1 more cold day,-3.1027,-3.638,-2.5644,-293.7927,-344.4833,-242.8206,0.0,139
+Weather_Days_Snowed,1 more day of snowfall,-7.7715,-10.6517,-4.7983,-735.8725,-1008.6048,-454.3482,0.0,17
+Weather_Days_With_Strong_Wind,1 more day of strong wind,-7.9739,-17.0286,2.0688,-755.0446,-1612.4212,195.8971,0.1156,7
+Avg_Wind,1 mph windier on average,1.6957,1.1958,2.1981,160.5662,113.226,208.1402,0.0,517
+Avg_Precip,0.05 in more rain per day,-3.5879,-5.0094,-2.1452,-339.7376,-474.334,-203.127,0.0,328

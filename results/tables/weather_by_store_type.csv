@@ -1,0 +1,19 @@
+weather,weather_label,feature,feature_label,stores_with,pct_with,pct_without,difference_p_value
+Avg_Max_Temp,10°F warmer average high,Store_Drive_Through,Drive-through,2,4.1714,3.1016,0.1524
+Avg_Max_Temp,10°F warmer average high,Store_Big_Box,Big-box location,3,1.2364,4.1821,0.0
+Avg_Max_Temp,10°F warmer average high,Store_Strip_Mall,Strip-mall location,6,4.1669,2.0335,0.0007
+Avg_Max_Temp,10°F warmer average high,Store_Traveller_Clients,Traveller clients,3,4.3318,2.8827,0.0294
+Avg_Max_Temp,10°F warmer average high,Store_Near_School,Near a school,4,4.0427,2.8582,0.0595
+Avg_Max_Temp,10°F warmer average high,Store_Minority_Clients,Minority clients,5,3.2696,3.4035,0.8283
+Weather_Days_Precipitated,1 more day with rain or snow,Store_Drive_Through,Drive-through,2,-4.6157,-2.2433,0.0064
+Weather_Days_Precipitated,1 more day with rain or snow,Store_Big_Box,Big-box location,3,-1.0358,-3.4446,0.0013
+Weather_Days_Precipitated,1 more day with rain or snow,Store_Strip_Mall,Strip-mall location,6,-3.38,-1.6858,0.0163
+Weather_Days_Precipitated,1 more day with rain or snow,Store_Traveller_Clients,Traveller clients,3,-4.4137,-2.0231,0.0017
+Weather_Days_Precipitated,1 more day with rain or snow,Store_Near_School,Near a school,4,-3.4498,-2.1292,0.0582
+Weather_Days_Precipitated,1 more day with rain or snow,Store_Minority_Clients,Minority clients,5,-3.111,-2.3478,0.2712
+Weather_Bad_Weather_days,1 more bad-weather day,Store_Drive_Through,Drive-through,2,-3.8046,-2.6128,0.0366
+Weather_Bad_Weather_days,1 more bad-weather day,Store_Big_Box,Big-box location,3,-1.2723,-3.5263,0.0
+Weather_Bad_Weather_days,1 more bad-weather day,Store_Strip_Mall,Strip-mall location,6,-3.5295,-1.8344,0.0004
+Weather_Bad_Weather_days,1 more bad-weather day,Store_Traveller_Clients,Traveller clients,3,-4.1055,-2.3171,0.0004
+Weather_Bad_Weather_days,1 more bad-weather day,Store_Near_School,Near a school,4,-3.4528,-2.4535,0.0361
+Weather_Bad_Weather_days,1 more bad-weather day,Store_Minority_Clients,Minority clients,5,-3.171,-2.5729,0.2043
